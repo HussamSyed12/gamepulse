@@ -1,6 +1,5 @@
 # GamePulse
 
-> AI-assisted portfolio prototype; uses synthetic examples only.
 
 **A game telemetry pipeline and SQL cohort explorer.** Follow first opens through day-one retention, day-seven retention and first-week purchasing. Designed to answer a common mobile analytics question: after a player opens the game, do they come back or buy anything?
 
