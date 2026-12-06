@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 544" role="img" aria-labelledby="title desc">
+<title id="title">GamePulse cohort report preview</title>
+<desc id="desc">Synthetic Australian Android data through 8 December 2026. Newest cohorts have incomplete observation windows.</desc>
+<rect width="1080" height="544" rx="12" fill="#0b1422"/>
+<text x="40" y="46" fill="#78f0c4" font-family="system-ui,sans-serif" font-size="13" font-weight="700">ANALYTICS / COHORT EXPLORER</text>
+<text x="40" y="99" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="53" font-weight="750">GamePulse</text>
+<text x="40" y="130" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="16" font-weight="500">Australia · Android · Synthetic data · As of 9 Dec 2026 UTC</text>
+<rect x="40" y="157" width="243" height="116" rx="8" fill="#132033" stroke="#293e55"/>
+<text x="55" y="186" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="500">First opens</text>
+<text x="55" y="225" fill="#78f0c4" font-family="system-ui,sans-serif" font-size="31" font-weight="700">133</text>
+<text x="55" y="251" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="13" font-weight="500">Unique player IDs</text>
+<rect x="292" y="157" width="243" height="116" rx="8" fill="#132033" stroke="#293e55"/>
+<text x="307" y="186" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="500">D1 retention</text>
+<text x="307" y="225" fill="#78f0c4" font-family="system-ui,sans-serif" font-size="31" font-weight="700">46.6%</text>
+<text x="307" y="251" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="13" font-weight="500">61 / 131 observable</text>
+<rect x="544" y="157" width="243" height="116" rx="8" fill="#132033" stroke="#293e55"/>
+<text x="559" y="186" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="500">D7 retention</text>
+<text x="559" y="225" fill="#78f0c4" font-family="system-ui,sans-serif" font-size="31" font-weight="700">24.4%</text>
+<text x="559" y="251" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="13" font-weight="500">21 / 86 observable</text>
+<rect x="796" y="157" width="243" height="116" rx="8" fill="#132033" stroke="#293e55"/>
+<text x="811" y="186" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="500">Buyer rate</text>
+<text x="811" y="225" fill="#78f0c4" font-family="system-ui,sans-serif" font-size="31" font-weight="700">5.4%</text>
+<text x="811" y="251" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="13" font-weight="500">5 / 93 observable</text>
+<rect x="40" y="292" width="999" height="216" rx="8" fill="#132033" stroke="#293e55"/>
+<text x="56" y="325" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="22" font-weight="700">Selected first-open cohorts</text>
+<text x="58" y="359" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="650">UTC date</text>
+<text x="260" y="359" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="650">First opens</text>
+<text x="438" y="359" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="650">D1 retained</text>
+<text x="626" y="359" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="650">D7 retained</text>
+<text x="807" y="359" fill="#a5b8cc" font-family="system-ui,sans-serif" font-size="14" font-weight="650">Day 0–6 buyers</text>
+<text x="58" y="394" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">2026-11-23</text>
+<text x="260" y="394" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">6</text>
+<text x="438" y="394" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">83.3% (5/6)</text>
+<text x="626" y="394" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">0.0% (0/6)</text>
+<text x="807" y="394" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">0.0% (0/6)</text>
+<text x="58" y="434" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">2026-12-05</text>
+<text x="260" y="434" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">13</text>
+<text x="438" y="434" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">30.8% (4/13)</text>
+<text x="626" y="434" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">—</text>
+<text x="807" y="434" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">—</text>
+<text x="58" y="474" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">2026-12-08</text>
+<text x="260" y="474" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">2</text>
+<text x="438" y="474" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">—</text>
+<text x="626" y="474" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">—</text>
+<text x="807" y="474" fill="#e4edf7" font-family="system-ui,sans-serif" font-size="15" font-weight="500">—</text>
+</svg>

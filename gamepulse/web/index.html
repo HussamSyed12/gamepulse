@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>GamePulse · Cohort Explorer</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <p class="eyebrow">ANALYTICS / COHORT EXPLORER</p>
+      <h1>Game<span>Pulse</span></h1>
+      <p>Follow first opens through day-one and day-seven retention, then see how many players purchase.</p>
+    </header>
+    <form id="filters" aria-label="Cohort filters">
+      <label>First cohort date <input type="date" name="start"></label>
+      <label>Last cohort date <input type="date" name="end"></label>
+      <label>As of (UTC) <input type="date" name="as_of"></label>
+      <label>Country code <input type="text" name="country" maxlength="2" placeholder="All" pattern="[A-Z]{2}"></label>
+      <label>Platform <select name="platform"><option value="">All</option><option value="android">Android</option><option value="ios">iOS</option></select></label>
+      <button type="submit">Apply filters</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section id="metrics" aria-label="Summary"></section>
+    <section class="surface" aria-labelledby="cohort-title">
+      <h2 id="cohort-title">Daily first-open cohorts</h2>
+      <p id="cohort-help">Rates use players whose entire observation window has elapsed. A dash means that the window is not yet complete.</p>
+      <div class="table-scroll" tabindex="0" aria-label="Scrollable cohort results">
+        <table aria-describedby="cohort-help">
+          <thead><tr><th scope="col">Cohort date (UTC)</th><th scope="col">First opens</th><th scope="col">D1 retained</th><th scope="col">D7 retained</th><th scope="col">Day 0–6 buyers</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Local reference dashboard. Demo data, when seeded, is synthetic. Buyer counts are reported, not independently verified.</footer>
+  </main>
+</body>
+</html>

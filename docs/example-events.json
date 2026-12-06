@@ -1,0 +1,5 @@
+[
+  {"v":1,"event_id":"ex-open-1","player_id":"demo-example","kind":"first_open","occurred_at":"2026-11-23T15:00:00Z","country":"AU","platform":"android"},
+  {"v":1,"event_id":"ex-session-1","player_id":"demo-example","kind":"session","occurred_at":"2026-11-24T15:00:00Z"},
+  {"v":1,"event_id":"ex-purchase-1","player_id":"demo-example","kind":"purchase","occurred_at":"2026-11-25T15:00:00Z","transaction_id":"demo-example-tx-1","currency":"AUD","amount_minor":499}
+]
